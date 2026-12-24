@@ -1,0 +1,165 @@
+/* Universal styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f3fa;
+    color: #333;
+}
+
+/* Main Container */
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #6842c2;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+/* Form */
+.task-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.task-form input,
+.task-form select {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.task-form button {
+    background-color: #6842c2;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Filter Buttons */
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    padding: 9px 18px;
+    border: none;
+    background-color: #eeeaf7;
+    color: #6842c2;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.filters .active-filter {
+    background-color: #6842c2;
+    color: white;
+}
+
+/* Individual Tasks */
+.task {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 18px;
+    border: 1px solid #eee;
+    border-radius: 9px;
+    margin-bottom: 12px;
+}
+
+.task-info {
+    flex: 1;
+}
+
+.task-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.task-info p {
+    font-size: 13px;
+    color: #888;
+    margin-top: 8px;
+}
+
+/* Priority Labels */
+.priority {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.low {
+    background-color: #d8f5e1;
+    color: #16803c;
+}
+
+.medium {
+    background-color: #fff0cc;
+    color: #a66a00;
+}
+
+.high {
+    background-color: #ffe0e0;
+    color: #d32f2f;
+}
+
+/* Completed Task */
+.completed h3 {
+    text-decoration: line-through;
+    color: #999;
+}
+
+/* Edit and Delete Buttons */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions button {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.edit {
+    background-color: #e5dcff;
+    color: #6842c2;
+}
+
+.delete {
+    background-color: #ffe1e1;
+    color: #d32f2f;
+}
+

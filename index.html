@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <!-- CSS File Link -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>My Daily Tasks</h1>
+            <p>Organize your day, one task at a time!</p>
+        </header>
+
+        <form class="task-form">
+            <input type="text" placeholder="Enter task title" required>
+
+            <input type="date" required>
+            <select required>
+                <option value="">Select Priority</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <button type="submit">Add Task</button>
+        </form>
+        <div class="filters">
+            <button class="active-filter">All</button>
+            <button>Active</button>
+            <button>Completed</button>
+        </div>
+        <!-- Task List -->
+        <div class="task-list">
+            <!-- Task 1 -->
+            <div class="task completed">
+                <input type="checkbox">
+                <div class="task-info">
+                    <h3>Complete HTML Assignment</h3>
+                    <span class="priority high">High</span>
+                    <p>Due: 25 December 2026</p>
+                </div>
+                <div class="actions">
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div>
+            <!-- Task 2 -->
+            <div class="task">
+                <input type="checkbox">
+                <div class="task-info">
+                    <h3>Practice CSS</h3>
+                    <span class="priority medium">Medium</span>
+                    <p>Due: 26 December 2026</p>
+                </div>
+                <div class="actions">
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div>
+            <!-- Task 3 -->
+            <div class="task ">
+                <input type="checkbox" checked>
+                <div class="task-info">
+                    <h3>Read JavaScript Notes</h3>
+                    <span class="priority low">Low</span>
+                    <p>Due: 24 December 2026</p>
+                </div>
+                <div class="actions">
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div>
+            <!-- Task 4 -->
+            <div class="task">
+                <input type="checkbox">
+                <div class="task-info">
+                    <h3>Build a Portfolio Website</h3>
+                    <span class="priority high">High</span>
+                    <p>Due: 28 December 2026</p>
+                </div>
+                <div class="actions">
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div>
+            <!-- Task 5 -->
+            <div class="task completed">
+                <input type="checkbox">
+                <div class="task-info">
+                    <h3>Learn Tailwind css</h3>
+                    <span class="priority medium">Medium</span>
+                    <p>Due: 15 December 2026</p>
+                </div>
+                <div class="actions">
+                    <button class="edit">Edit</button>
+                    <button class="delete">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -10,6 +10,8 @@ A simple Todo Application created using HTML and CSS.
 ## Technologies Used
 - HTML5
 - CSS3
+## GitHub Repository
 
+Project Link: https://github.com/shifanazeer11/To-do-application
 ## Author
 Shifa Nazeer
